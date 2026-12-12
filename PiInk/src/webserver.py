@@ -220,7 +220,7 @@ def updateEink(filename,settings):
 
         # Display the image
         if not DEBUG:
-            inky_display.set_image(img)
+            inky_display.set_image(img, saturation=1.0)
             inky_display.show()
         else:
             img.show()
